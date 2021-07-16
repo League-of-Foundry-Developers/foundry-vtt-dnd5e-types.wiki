@@ -3,7 +3,7 @@
 - These are expected to be installed beside [`foundry-vtt-types`](https://github.com/League-of-Foundry-Developers/foundry-vtt-types).
 - These do not fully type the methods marked private on Document classes, nor some of the private functions in the system files.
 
-These are generated types created from the jsDoc of the system, as such they may be incomplete or just plain wrong. Please [open an issue]() if you find something about that. We recommend resorting to some [Declaration Merging](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/A-Quick-Guide-to-Declaration-Merging) if you encounter issues as well.
+These are generated types created from the jsDoc of the system, as such they may be incomplete or just plain wrong. Please [open an issue](https://github.com/League-of-Foundry-Developers/foundry-vtt-dnd5e-types/issues/new/choose) if you find something about that. We recommend resorting to some [Declaration Merging](https://github.com/League-of-Foundry-Developers/foundry-vtt-types/wiki/A-Quick-Guide-to-Declaration-Merging) if you encounter issues as well.
 
 
 ## Installation & Setup
